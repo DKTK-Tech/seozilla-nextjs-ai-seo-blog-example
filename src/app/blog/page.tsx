@@ -38,7 +38,7 @@ export default async function BlogPage() {
             )}
             <div className="p-6">
               <h2 className="text-xl font-semibold mb-2">{post.title}</h2>
-              <p className="text-gray-600 mb-4 line-clamp-3">{post.excerpt}</p>
+              <p className="text-gray-600 mb-4 line-clamp-3">{post.summary}</p>
 
               <div className="flex items-center justify-between text-sm text-gray-500">
                 <div className="flex items-center gap-2">

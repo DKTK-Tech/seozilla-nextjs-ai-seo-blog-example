@@ -1,6 +1,12 @@
 # SEOZilla + Next.js Example
 
-A minimal Next.js 15 starter that pulls blog posts from the [SEOZilla](https://seozilla.ai) API and renders them with full SEO metadata support.
+A minimal Next.js 15 starter that pulls blog posts from the [SEOZilla](https://www.seozilla.ai) API and renders them with full SEO metadata support.
+
+## About SEOZilla
+
+[SEOZilla](https://www.seozilla.ai) is an AI-powered SEO content writing platform that helps businesses scale their organic search presence. It generates fully optimized, publish-ready articles — complete with meta titles, meta descriptions, structured headings, and keyword targeting — all driven by real search data.
+
+Whether you're looking to automate AI SEO content at scale, build a programmatic blog, or integrate a managed content pipeline directly into your Next.js site, SEOZilla handles the writing while you own the delivery. This example project shows exactly how to do that: pull your SEOZilla articles via the REST API and render them in a fast, SEO-friendly Next.js app with proper Open Graph tags, a dynamic sitemap, and clean URLs out of the box.
 
 ## What's included
 
@@ -16,8 +22,8 @@ A minimal Next.js 15 starter that pulls blog posts from the [SEOZilla](https://s
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/your-username/seozilla-nextjs-example.git
-cd seozilla-nextjs-example
+git clone https://github.com/DKTK-Tech/seozilla-nextjs-ai-seo-blog-example.git
+cd seozilla-nextjs-ai-seo-blog-example
 npm install
 ```
 
@@ -82,6 +88,7 @@ The markdown renderer handles SEOZilla's extended MDX syntax:
 | `SEOZILLA_API_BASE_URL` | Yes | Base URL (`https://www.seozilla.ai/api/rest`) |
 | `SEOZILLA_PROJECT_ID` | Yes | Your SEOZilla project ID |
 | `NEXT_PUBLIC_SITE_NAME` | No | Site name shown in the header and as fallback author |
+| `NEXT_PUBLIC_SITE_URL` | No | Production domain used for sitemap URLs (no trailing slash) |
 
 ## License
 
