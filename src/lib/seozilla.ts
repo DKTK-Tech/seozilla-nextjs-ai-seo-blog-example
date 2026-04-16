@@ -151,6 +151,7 @@ export async function getAllArticles(): Promise<SeozillaArticle[]> {
           Authorization: `Bearer ${API_KEY}`,
           "Content-Type": "application/json",
         },
+        cache: "no-store",
       }
     );
 
@@ -184,6 +185,7 @@ export async function getArticleById(
           Authorization: `Bearer ${API_KEY}`,
           "Content-Type": "application/json",
         },
+        cache: "no-store",
       }
     );
 
